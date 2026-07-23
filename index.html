@@ -5,109 +5,259 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AXIA JERSEY | Premium Football Jersey</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
 body{
-font-family:Poppins,sans-serif;
-background:linear-gradient(135deg,#0f172a,#111827,#1e293b);
-color:#fff;
+background:#0b1120;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+top:-200px;
+right:-200px;
+width:500px;
+height:500px;
+background:#ee4d2d33;
+filter:blur(140px);
+z-index:-1;
+}
+
+body::after{
+content:'';
+position:fixed;
+bottom:-250px;
+left:-200px;
+width:450px;
+height:450px;
+background:#25d36622;
+filter:blur(140px);
+z-index:-1;
 }
 
 .container{
-max-width:500px;
+max-width:480px;
 margin:auto;
-padding:30px 20px;
+padding:20px;
 }
 
 .hero{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:28px;
+padding:35px 25px;
 text-align:center;
-padding:35px;
-border-radius:24px;
-background:rgba(255,255,255,.08);
-backdrop-filter:blur(12px);
-border:1px solid rgba(255,255,255,.1);
-box-shadow:0 15px 40px rgba(0,0,0,.3);
+box-shadow:0 15px 40px rgba(0,0,0,.4);
+animation:fadeUp .8s;
 }
 
 .logo{
-width:110px;
-height:110px;
+
+width:95px;
+height:95px;
 margin:auto;
 border-radius:50%;
-background:#EE4D2D;
+background:linear-gradient(135deg,#ff7a00,#ee4d2d);
 display:flex;
 align-items:center;
 justify-content:center;
-font-size:48px;
-margin-bottom:20px;
+font-size:42px;
+margin-bottom:18px;
+box-shadow:0 10px 30px rgba(238,77,45,.45);
+
 }
 
 h1{
 font-size:32px;
 font-weight:800;
+margin-bottom:6px;
 }
 
-p{
-margin-top:10px;
-opacity:.8;
-line-height:1.6;
+.subtitle{
+color:#cbd5e1;
+font-size:15px;
+line-height:1.8;
 }
 
-.buttons{
-margin-top:30px;
-display:flex;
-flex-direction:column;
-gap:15px;
+.rating{
+
+display:inline-block;
+margin-top:15px;
+padding:10px 18px;
+background:#182338;
+border-radius:50px;
+font-size:14px;
+font-weight:600;
+
 }
 
-.btn{
-display:flex;
-justify-content:center;
-align-items:center;
+.button{
+
+display:block;
 text-decoration:none;
-padding:18px;
+padding:17px;
+margin-top:16px;
 border-radius:16px;
 font-weight:700;
 font-size:17px;
-transition:.3s;
-color:#fff;
+transition:.35s;
+color:white;
+
 }
 
-.btn:hover{
+.button:hover{
+
 transform:translateY(-4px);
+
 }
 
-.shopee{background:#EE4D2D;}
-.wa{background:#25D366;}
-.dark{background:#1f2937;}
+.shopee{
+
+background:#EE4D2D;
+box-shadow:0 12px 30px rgba(238,77,45,.35);
+
+}
+
+.whatsapp{
+
+background:#25D366;
+box-shadow:0 12px 30px rgba(37,211,102,.30);
+
+}
+
+.search-box{
+
+margin-top:35px;
+margin-bottom:20px;
+
+}
+
+.search-box input{
+
+width:100%;
+padding:17px;
+border:none;
+outline:none;
+border-radius:15px;
+background:#17233b;
+color:white;
+font-size:15px;
+
+}
+
+.section-title{
+
+margin-top:15px;
+margin-bottom:20px;
+font-size:22px;
+font-weight:700;
+
+}
 
 .products{
-margin-top:40px;
+
 display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:15px;
+gap:18px;
+
 }
 
-.card{
-background:#1f2937;
-border-radius:18px;
-padding:18px;
+.product{
+
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.08);
+border-radius:20px;
+padding:20px;
+transition:.35s;
+
+}
+
+.product:hover{
+
+transform:translateY(-6px);
+
+}
+
+.badge{
+
+display:inline-block;
+padding:6px 12px;
+background:#EE4D2D;
+border-radius:50px;
+font-size:12px;
+font-weight:700;
+margin-bottom:14px;
+
+}
+
+.product h3{
+
+font-size:18px;
+margin-bottom:8px;
+
+}
+
+.price{
+
+font-size:24px;
+font-weight:800;
+color:#FFD54A;
+margin-bottom:18px;
+
+}
+
+.buy{
+
+display:block;
+background:#EE4D2D;
+color:white;
+text-decoration:none;
 text-align:center;
+padding:14px;
+border-radius:14px;
+font-weight:700;
+transition:.3s;
+
 }
 
-.card h3{
-margin-top:10px;
+.buy:hover{
+
+background:#ff633d;
+
 }
 
-footer{
-text-align:center;
-margin:40px 0 10px;
-opacity:.7;
-font-size:13px;
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
 }
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
 </style>
+
 </head>
 
 <body>
@@ -120,67 +270,360 @@ font-size:13px;
 
 <h1>AXIA JERSEY</h1>
 
-<p>
-Jersey Bola Premium Grade Ori & Player Issue<br>
-Fast Response • Trusted Seller
+<p class="subtitle">
+
+Premium Football Jersey<br>
+
+Original Quality • Fast Response
+
 </p>
 
-<div class="buttons">
+<div class="rating">
 
-<a class="btn shopee"
+⭐⭐⭐⭐⭐ Trusted Seller
+
+</div>
+
+<a class="button shopee"
+
 href="https://s.shopee.co.id/9pcvKL12nS"
+
 target="_blank">
-🛒 Belanja di Shopee
+
+🛒 BELANJA DI SHOPEE
+
 </a>
 
-<a class="btn wa"
+<a class="button whatsapp"
+
 href="https://wa.me/628285945221889"
+
 target="_blank">
-💬 Chat WhatsApp
-</a>
 
-<a class="btn dark"
-href="#produk">
-🔥 Lihat Produk
+💬 CHAT WHATSAPP
+
 </a>
 
 </div>
 
-</div>
+<div class="search-box">
 
-<div id="produk" class="products">
-
-<div class="card">
-<h2>🇦🇷</h2>
-<h3>Argentina</h3>
-<p>Home & Away</p>
-</div>
-
-<div class="card">
-<h2>🇪🇸</h2>
-<h3>Spanyol</h3>
-<p>Home & Away</p>
-</div>
-
-<div class="card">
-<h2>🇧🇷</h2>
-<h3>Brasil</h3>
-<p>Player Issue</p>
-</div>
-
-<div class="card">
-<h2>🏆</h2>
-<h3>Koleksi Lainnya</h3>
-<p>Lihat di Shopee</p>
-</div>
+<input type="text" id="search" placeholder="🔍 Cari jersey...">
 
 </div>
 
-<footer>
-© 2026 AXIA JERSEY • All Rights Reserved
+<h2 class="section-title">
+
+🔥 NEW ARRIVAL
+
+</h2>
+
+<div class="products" id="productList">
+  <div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Barcelona Home 2026/2027</h3>
+    <div class="price">Rp145.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Arsenal Home 2026/2027</h3>
+    <div class="price">Rp140.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Manchester United Home 2026/2027</h3>
+    <div class="price">Rp155.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">LIMITED</span>
+    <h3>Jersey Juventus Terrace Icons 2025/2026</h3>
+    <div class="price">Rp185.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Real Madrid Third 2026/2027 (Merah Marun)</h3>
+    <div class="price">Rp155.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Real Madrid Third 2026/2027 (Hijau)</h3>
+    <div class="price">Rp155.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Arsenal Away 2026/2027</h3>
+    <div class="price">Rp160.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">HOT</span>
+    <h3>Jersey GO Juve Home 2026/2027</h3>
+    <div class="price">Rp150.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Manchester United Third 2026/2027</h3>
+    <div class="price">Rp140.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">LIMITED</span>
+    <h3>Jersey Bola Edisi Spesial Barcelona 2026/2027</h3>
+    <div class="price">Rp205.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Barcelona Third 2026/2027</h3>
+    <div class="price">Rp155.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+<div class="product">
+    <span class="badge">NEW</span>
+    <h3>Jersey Arsenal Third 2027</h3>
+    <div class="price">Rp155.000</div>
+    <a class="buy" href="https://s.shopee.co.id/9pcvKL12nS" target="_blank">🛒 Beli di Shopee</a>
+</div>
+
+</div>
+
+<section style="margin-top:40px;background:rgba(255,255,255,.06);padding:25px;border-radius:20px;">
+    <h2 style="margin-bottom:15px;">Kenapa Belanja di AXIA JERSEY?</h2>
+
+    <p>✅ Premium Quality</p>
+    <p>🚚 Pengiriman Cepat</p>
+    <p>💬 Fast Response</p>
+    <p>🔒 Belanja Aman melalui Shopee</p>
+</section>
+
+<footer style="text-align:center;margin:40px 0;color:#94a3b8;">
+    <p><strong>AXIA JERSEY</strong></p>
+    <p>Premium Football Jersey</p>
+    <br>
+    <a href="https://wa.me/628285945221889" style="color:#25D366;text-decoration:none;font-weight:bold;">💬 Hubungi via WhatsApp</a>
 </footer>
+<script>
 
-</div>
+// ===============================
+// SEARCH PRODUCT
+// ===============================
+
+const searchInput = document.getElementById("search");
+
+searchInput.addEventListener("keyup", function(){
+
+let keyword = this.value.toLowerCase();
+
+let products = document.querySelectorAll(".product");
+
+products.forEach(function(card){
+
+let title = card.querySelector("h3").textContent.toLowerCase();
+
+if(title.indexOf(keyword) > -1){
+
+card.style.display="block";
+
+}else{
+
+card.style.display="none";
+
+}
+
+});
+
+});
+
+
+// ===============================
+// SCROLL ANIMATION
+// ===============================
+
+const observer = new IntersectionObserver((entries)=>{
+
+entries.forEach((entry)=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".product").forEach((el)=>{
+
+el.style.opacity="0";
+el.style.transform="translateY(40px)";
+el.style.transition=".6s";
+
+observer.observe(el);
+
+});
+
+
+// ===============================
+// BACK TO TOP
+// ===============================
+
+const topButton=document.createElement("button");
+
+topButton.innerHTML="⬆";
+
+topButton.id="topButton";
+
+document.body.appendChild(topButton);
+
+topButton.style.position="fixed";
+topButton.style.bottom="90px";
+topButton.style.right="20px";
+topButton.style.width="55px";
+topButton.style.height="55px";
+topButton.style.borderRadius="50%";
+topButton.style.border="none";
+topButton.style.background="#EE4D2D";
+topButton.style.color="#fff";
+topButton.style.fontSize="22px";
+topButton.style.cursor="pointer";
+topButton.style.display="none";
+topButton.style.boxShadow="0 10px 25px rgba(238,77,45,.4)";
+topButton.style.zIndex="999";
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>300){
+
+topButton.style.display="block";
+
+}else{
+
+topButton.style.display="none";
+
+}
+
+});
+
+topButton.onclick=()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+
+// ===============================
+// FLOATING WHATSAPP
+// ===============================
+
+const wa=document.createElement("a");
+
+wa.href="https://wa.me/628285945221889";
+
+wa.target="_blank";
+
+wa.innerHTML="💬";
+
+document.body.appendChild(wa);
+
+wa.style.position="fixed";
+wa.style.bottom="20px";
+wa.style.right="20px";
+wa.style.width="60px";
+wa.style.height="60px";
+wa.style.background="#25D366";
+wa.style.borderRadius="50%";
+wa.style.display="flex";
+wa.style.alignItems="center";
+wa.style.justifyContent="center";
+wa.style.fontSize="28px";
+wa.style.textDecoration="none";
+wa.style.boxShadow="0 10px 30px rgba(37,211,102,.5)";
+wa.style.zIndex="999";
+wa.style.animation="float 2s infinite";
+
+</script>
+
+<style>
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+.product:hover{
+
+box-shadow:0 20px 45px rgba(0,0,0,.45);
+
+}
+
+.buy:hover{
+
+transform:scale(1.03);
+
+}
+
+.hero{
+
+animation:hero .8s;
+
+}
+
+@keyframes hero{
+
+from{
+
+opacity:0;
+transform:translateY(-30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+</style>
 
 </body>
 </html>
